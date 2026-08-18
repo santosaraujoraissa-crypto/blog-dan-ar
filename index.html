@@ -1,1 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dance World 💃</title>
 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Dance<span>World</span> 💗</h1>
+
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#estilos">Estilos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button id="menu-btn">☰</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="hero-text">
+                <p class="subtitle">✨ UM MUNDO EM MOVIMENTO ✨</p>
+                <h2>Dance, <span>expresse</span> e seja você!</h2>
+                <p>
+                    Descubra a magia da dança e conheça diferentes estilos,
+                    histórias, curiosidades e dicas para quem ama se movimentar.
+                </p>
+
+                <a href="#estilos" class="button">Explorar danças 💃</a>
+            </div>
+
+            <div class="hero-dance">
+                💃
+            </div>
+        </section>
+
+        <section id="estilos" class="styles-section">
+            <p class="subtitle">💗 EXPLORE</p>
+            <h2>Tipos de dança</h2>
+            <p class="description">
+                Existem milhares de formas de dançar. Conheça algumas delas!
+            </p>
+
+            <div class="dance-grid">
+
+                <article class="dance-card">
+                    <div class="dance-icon">🩰</div>
+                    <h3>Ballet</h3>
+                    <p>
+                        Uma dança clássica conhecida pela técnica, elegância,
+                        precisão e leveza dos movimentos.
+                    </p>
+                    <button class="learn-btn" data-dance="Ballet">
+                        Saiba mais
+                    </button>
+                </article>
+
+                <article class="dance-card">
+                    <div class="dance-icon">🔥</div>
+                    <h3>Hip Hop</h3>
+                    <p>
+                        Um estilo urbano cheio de atitude, criatividade,
+                        energia e expressão corporal.
+                    </p>
+                    <button class="learn-btn" data-dance="Hip Hop">
+                        Saiba mais
+                    </button>
+                </article>
+
+                <article class="dance-card">
+                    <div class="dance-icon">💃</div>
+                    <h3>Salsa</h3>
+                    <p>
+                        Uma dança latina vibrante, marcada por ritmos rápidos
+                        e muita conexão entre os dançarinos.
+                    </p>
+                    <button class="learn-btn" data-dance="Salsa">
+                        Saiba mais
+                    </button>
+                </article>
+
+                <article class="dance-card">
+                    <div class="dance-icon">🌹</div>
+                    <h3>Tango</h3>
+                    <p>
+                        Uma dança envolvente e expressiva, famosa por seus
+                        movimentos marcantes e sua intensidade.
+                    </p>
+                    <button class="learn-btn" data-dance="Tango">
+                        Saiba mais
+                    </button>
+                </article>
+
+                <article class="dance-card">
+                    <div class="dance-icon">🎶</div>
+                    <h3>Jazz</h3>
+                    <p>
+                        Combina técnica, musicalidade e expressão em movimentos
+                        dinâmicos e cheios de personalidade.
+                    </p>
+                    <button class="learn-btn" data-dance="Jazz">
+                        Saiba mais
+                    </button>
+                </article>
+
+                <article class="dance-card">
+                    <div class="dance-icon">🌴</div>
+                    <h3>Forró</h3>
+                    <p>
+                        Um dos ritmos mais queridos do Brasil, perfeito para
+                        dançar a dois e celebrar a cultura nordestina.
+                    </p>
+                    <button class="learn-btn" data-dance="Forró">
+                        Saiba mais
+                    </button>
+                </article>
+
+                <article class="dance-card">
+                    <div class="dance-icon">🥁</div>
+                    <h3>Samba</h3>
+                    <p>
+                        Um ritmo brasileiro marcado por musicalidade,
+                        alegria, gingado e muita energia.
+                    </p>
+                    <button class="learn-btn" data-dance="Samba">
+                        Saiba mais
+                    </button>
+                </article>
+
+                <article class="dance-card">
+                    <div class="dance-icon">✨</div>
+                    <h3>Dança Contemporânea</h3>
+                    <p>
+                        Um estilo que valoriza a liberdade, a experimentação
+                        e diferentes formas de expressão.
+                    </p>
+                    <button class="learn-btn" data-dance="Dança Contemporânea">
+                        Saiba mais
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div>
+                <p class="subtitle">💗 SOBRE O BLOG</p>
+                <h2>A dança é uma forma de contar histórias.</h2>
+
+                <p>
+                    O DanceWorld foi criado para reunir pessoas apaixonadas
+                    por dança. Aqui você pode descobrir novos estilos,
+                    aprender sobre diferentes culturas e encontrar inspiração
+                    para continuar dançando.
+                </p>
+
+                <p>
+                    Do ballet ao hip hop, do samba ao tango: toda dança tem
+                    uma história para contar.
+                </p>
+            </div>
+
+            <div class="quote">
+                <span>“</span>
+                Dance como se ninguém estivesse olhando.
+                <span>”</span>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <p class="subtitle">📩 ENTRE EM CONTATO</p>
+            <h2>Vamos conversar?</h2>
+
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Seu nome" required>
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+                <textarea id="message" placeholder="Sua mensagem" required></textarea>
+
+                <button type="submit" class="button">
+                    Enviar mensagem 💗
+                </button>
+            </form>
+
+            <p id="form-message"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>Dance<span>World</span> 💗</h3>
+        <p>Feito com amor para quem ama dançar.</p>
+        <p>© 2026 DanceWorld - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
